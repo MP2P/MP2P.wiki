@@ -36,7 +36,7 @@ Templates mut be written on their own line:
 * Getters should be declared as const member functions.
 
 ## Using namespace
-**NEVER** bring namespaces to .hh files. Read C++ Coding Standards for more information on why.
+**NEVER** bring namespaces to .hh files. Read C++ Coding Standards item 59 for more information on why.
 
 ## Comments
 Prefer commenting header files instead of implementation. Keep the implementation details to the .cc/.hxx though.
